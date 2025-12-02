@@ -98,10 +98,10 @@ end
 
 type AnyProps = { [any]: any }
 type Create = (
-    (Instance) -> (AnyProps) -> Instance
-) & (
-    (string, AnyProps) -> Instance
-) & (
+--    (Instance) -> (AnyProps) -> Instance
+--) & (
+--    (string, AnyProps) -> Instance
+--) & (
     <Name>(Name|keyof<Instances>) -> (Properties<index<Instances, Name>>) -> index<Instances, Name>
 )
 
